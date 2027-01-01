@@ -22,7 +22,7 @@
 - T14-B/T18 的真实 Claude/Codex Agent、Ubuntu/macOS/Windows、native-resume/new-session 矩阵仍为 `unknown`、`coverage-gap`、`not_run` 或 `HOLD`。
 - T20 外部用户观察仍为 0 名；T21、Q01–Q24 以及原始 S01–S36 仍有 unavailable/unknown 项。
 - `docs/compatibility.md` 继续把 help/参数探测和真实接续认证分开；`docs/verification/user-study-v0.2.md` 继续保留 0 名观察参与者。旧包的 macOS Codex 三格观察不迁移为本候选的真实 Agent 认证。
-- candidate、公开 prerelease、GitHub stable、npm 分发四者边界保持分开：公开 prerelease 是 `v0.2.0-dev.0` → `967ceee`；GitHub stable 是 `v0.2.1` → `4854c40`；npm `0.2.1` 尚未发布。
+- candidate、公开 prerelease、GitHub stable、npm 分发四者边界保持分开：公开 prerelease 是 `v0.2.0-dev.0` → `967ceee`；GitHub stable 是 `v0.2.1` → `4854c40`（schema 11）；npm `0.2.1` 尚未发布。当前开发 `main` 是 `69bb7f8`、schema 15；包版本字符串仍为 `0.2.1`，同一版本字符串对应两套数据库。
 
 ## 执行步骤
 

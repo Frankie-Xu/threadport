@@ -1,8 +1,12 @@
 # v0.2 发布决策：GitHub stable 已发布，npm 仍未发布
 
+## 当前公开身份
+
+GitHub 稳定版资产 `threadport-0.2.1.tgz` 绑定提交 `4854c4079985c5fe03e6bcf2720ca73f5e35229d`，SQLite schema 为 11。开发线 `main` 当前为提交 `69bb7f8e37743b146dfe953a36805ba019ad0e5d`，schema 为 15。两边的包版本字符串都仍是 `0.2.1`。同一版本字符串对应两套数据库：已发布 GitHub 资产与开发 `main`。旧二进制拒绝打开更新的 schema。
+
 ## 2026-09-23 v0.2.1 stable 发布记录
 
-稳定版本为 `0.2.1`，发布提交为 `4854c4079985c5fe03e6bcf2720ca73f5e35229d`。tag [`v0.2.1`](https://github.com/Frankie-Xu/threadport/releases/tag/v0.2.1) 和 [GitHub Stable Release](https://github.com/Frankie-Xu/threadport/releases/tag/v0.2.1) 已创建，main CI run [`35812593138`](https://github.com/Frankie-Xu/threadport/actions/runs/35812593138) 的 Ubuntu、macOS、Windows Node 24 与 aggregate check 全部通过。
+GitHub 稳定版资产绑定提交 `4854c4079985c5fe03e6bcf2720ca73f5e35229d`，当时包版本字符串为 `0.2.1`，schema 为 11。tag [`v0.2.1`](https://github.com/Frankie-Xu/threadport/releases/tag/v0.2.1) 和 [GitHub Stable Release](https://github.com/Frankie-Xu/threadport/releases/tag/v0.2.1) 已创建，main CI run [`35812593138`](https://github.com/Frankie-Xu/threadport/actions/runs/35812593138) 的 Ubuntu、macOS、Windows Node 24 与 aggregate check 全部通过。该记录描述已发布资产；当前开发 `main` 见上文「当前公开身份」。
 
 GitHub asset `threadport-0.2.1.tgz` 为 264 个文件，`trackedChanges=false`，`sourceCommit=4854c4079985c5fe03e6bcf2720ca73f5e35229d`，SHA-256 为 `8659e7d286d8cf29d6ab7aac7c92fe57b3dd0359e9719ce0bf01a25c4ecd7d08`，SHA-512 integrity 为 `sha512-n4lIFDUnpeLwFwNkFrGcS1V1bqLLh2MzxIkXX1yuNekGbMZVtqBkxkzYXEPI7invSBQyaJ+8KPwkX+7Gy4iJ0g==`。证据见 [stable package manifest](packages/control-plane-stable-0.2.1.json)。
 
