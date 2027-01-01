@@ -2,6 +2,8 @@
 
 T05 开发分支要求 Node >=24.0.0；使用 `.nvmrc` 的 Node 24。已发布的 v0.1 不被追溯修改，本任务不发布新版本。better-sqlite3 13.0.3 与类型包 9.6.0 精确锁定；CI 在三种系统的 Node 24 上执行干净安装、回归和 tarball 安装，实际原生加载后创建 SQLite。SQL migrations 随包分发。
 
+当前公开身份：GitHub 稳定版资产绑定提交 `4854c4079985c5fe03e6bcf2720ca73f5e35229d`，schema 11。开发线 `main` 为提交 `69bb7f8e37743b146dfe953a36805ba019ad0e5d`，schema 15。两边包版本字符串都是 `0.2.1`。同一版本字符串对应两套数据库。高于程序认识版本的数据库拒绝打开；回退须恢复对应升级前备份。
+
 ## 存储入口
 
 新增 SDK 子路径 `threadport/storage`。旧 Capsule 文件导出不创建数据库。后续 CLI/API 在 composition root 调用同一 openStore；本任务没有提前增加 inbox 命令。
